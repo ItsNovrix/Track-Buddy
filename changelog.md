@@ -1,8 +1,14 @@
 # 🚀 Changelog for Track Buddy
 
+## v1.0.15
+
+* Updated app to latest Devvit release (0.15.9).
+
+---
+
 ## v1.0.14
 
-* Updated app to latest Devvit release
+* Updated app to latest Devvit release (0.15.3).
 
 ---
 

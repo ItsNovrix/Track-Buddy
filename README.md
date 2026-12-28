@@ -89,9 +89,9 @@ Track upcoming features, planned updates, and known issues for all my Devvit app
 
 ## 🚀 Changelog
 
-**Latest Version:** v1.0.14
+**Latest Version:** v1.0.15
 
-* Updated app to latest Devvit release.
+* Updated app to latest Devvit release (0.15.9).
 
 For the full changelog, please visit the Track Buddy [GitHub](https://github.com/ItsNovrix/Track-Buddy).
 
